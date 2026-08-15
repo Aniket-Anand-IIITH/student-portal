@@ -2,7 +2,6 @@ def display_welcome_message(student_name):
     """Display a welcome message for a student."""
     print(f"Welcome to Student Portal, {student_name}! [Version B]")
 
-
 def get_student_name():
     """Collect and validate the student's name."""
     student_name = input("Enter your name: ").strip()
