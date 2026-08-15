@@ -92,3 +92,14 @@ For example:
 
 Enter your name: Aniket
 Welcome to Student Portal, Aniket!
+
+## Project Structure Details
+
+The main directories and files serve the following purposes:
+
+- `src/main.py` - Main Python application and entry point.
+- `docs/` - Documentation and supporting project material.
+- `README.md` - Project overview, setup, and usage documentation.
+- `.gitignore` - Prevents temporary, environment, and IDE files from being tracked.
+
+The project structure is intentionally kept simple so that new features can be added through separate Git branches.
