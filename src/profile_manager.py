@@ -11,3 +11,10 @@ class ProfileManager:
     def get_profile(self):
         """Return the current student profile."""
         return self.profile
+
+    def update_profile(self, name=None, student_id=None):
+        """Update existing profile information."""
+        if name:
+            self.profile["name"] = name
+        if student_id:
+            self.profile["student_id"] = student_id
