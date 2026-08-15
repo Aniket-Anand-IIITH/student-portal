@@ -21,8 +21,9 @@ def main():
     """Run the Student Portal application."""
     student_name = get_student_name()
 
-    if student_name:
-        display_welcome_message(student_name)
+if student_name:
+    display_welcome_message(student_name)
+    print(f"Portal status: {get_portal_status()}")
 
 
 if __name__ == "__main__":
