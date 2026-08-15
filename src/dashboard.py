@@ -14,3 +14,7 @@ class Dashboard:
         """Update the dashboard status."""
         self.active = status == "active"
 
+    def is_active(self):
+        """Return the current dashboard status."""
+        return self.active
+
