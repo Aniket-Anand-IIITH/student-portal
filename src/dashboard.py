@@ -18,3 +18,9 @@ class Dashboard:
         """Return the current dashboard status."""
         return self.active
 
+if __name__ == "__main__":
+    dashboard = Dashboard()
+    print(dashboard.get_summary())
+    dashboard.set_status("inactive")
+    print(f"Dashboard active: {dashboard.is_active()}")
+
