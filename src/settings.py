@@ -10,3 +10,7 @@ class Settings:
   def enable_notifications(self):
         """Enable student portal notifications."""
         self.notifications_enabled = True
+
+    def disable_notifications(self):
+        """Disable student portal notifications."""
+        self.notifications_enabled = False
