@@ -1,6 +1,6 @@
 def display_welcome_message(student_name):
     """Display a welcome message for a student."""
-    print(f"Welcome to Student Portal, {student_name}!")
+    print(f"Welcome to Student Portal, {student_name}! [Dashboard draft]")
 
 
 def get_student_name():
@@ -24,3 +24,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Dashboard integration in progress
+dashboard_status = "pending"
+
