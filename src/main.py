@@ -28,3 +28,6 @@ if __name__ == "__main__":
 # Dashboard integration in progress
 dashboard_status = "pending"
 
+def get_portal_version():
+    """Return the current student portal version."""
+    return "1.0"
