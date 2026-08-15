@@ -44,3 +44,17 @@ The project currently includes:
 
 \- `.gitignore` - Files excluded from version control
 
+## Prerequisites
+
+Before running the project, make sure the following are installed:
+
+- Python 3.10 or newer
+- Git
+- A terminal such as Windows PowerShell
+- A GitHub account for repository access
+
+You can verify Python and Git installations with:
+
+```powershell
+python --version
+git --version
