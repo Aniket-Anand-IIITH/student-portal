@@ -6,3 +6,7 @@ class Settings:
 
     def get_notifications_status(self):
         return self.notifications_enabled
+
+  def enable_notifications(self):
+        """Enable student portal notifications."""
+        self.notifications_enabled = True
