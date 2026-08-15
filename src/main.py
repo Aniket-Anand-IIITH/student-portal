@@ -1,0 +1,26 @@
+def display_welcome_message(student_name):
+    """Display a welcome message for a student."""
+    print(f"Welcome to Student Portal, {student_name}!")
+
+
+def get_student_name():
+    """Collect and validate the student's name."""
+    student_name = input("Enter your name: ").strip()
+
+    if not student_name:
+        print("Student name cannot be empty.")
+        return None
+
+    return student_name
+
+
+def main():
+    """Run the Student Portal application."""
+    student_name = get_student_name()
+
+    if student_name:
+        display_welcome_message(student_name)
+
+
+if __name__ == "__main__":
+    main()
