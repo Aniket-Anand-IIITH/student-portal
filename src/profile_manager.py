@@ -7,3 +7,7 @@ class ProfileManager:
     def set_profile(self, name, student_id):
         self.profile["name"] = name
         self.profile["student_id"] = student_id
+
+    def get_profile(self):
+        """Return the current student profile."""
+        return self.profile
