@@ -58,3 +58,23 @@ You can verify Python and Git installations with:
 ```powershell
 python --version
 git --version
+
+## Setup
+
+Follow these steps to set up the project locally:
+
+1. Clone the repository:
+
+```powershell
+git clone https://github.com/Aniket-Anand-IIITH/student-portal.git
+
+2. Enter the project directory:
+cd student-portal
+
+3. Verify that Python is available:
+python --version
+
+4. Check the repository status:
+git status
+
+The project is now ready for development.
