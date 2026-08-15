@@ -20,3 +20,14 @@ class LoginManager:
     def is_authenticated(self):
         """Return whether a user is currently authenticated."""
         return self.authenticated
+
+if __name__ == "__main__":
+    manager = LoginManager()
+
+    if manager.login("student", "portal123"):
+        print("Login successful.")
+        print(f"Authenticated: {manager.is_authenticated()}")
+
+    manager.logout()
+    print(f"Authenticated after logout: {manager.is_authenticated()}")
+
