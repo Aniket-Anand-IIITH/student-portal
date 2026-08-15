@@ -36,3 +36,5 @@ def get_portal_status():
     """Return the current portal status."""
     return "operational"
 
+print(f"Welcome to Student Portal, {student_name}! [Conflict A]")
+
