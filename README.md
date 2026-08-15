@@ -78,3 +78,17 @@ python --version
 git status
 
 The project is now ready for development.
+
+## Running the Application
+
+After completing the setup, run the Student Portal application with:
+
+```powershell
+python .\src\main.py
+
+The application will ask for the student's name and display a welcome message.
+
+For example:
+
+Enter your name: Aniket
+Welcome to Student Portal, Aniket!
