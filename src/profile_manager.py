@@ -18,3 +18,9 @@ class ProfileManager:
             self.profile["name"] = name
         if student_id:
             self.profile["student_id"] = student_id
+
+if __name__ == "__main__":
+    manager = ProfileManager()
+    manager.set_profile("Aniket Anand", "SP001")
+    manager.update_profile(student_id="SP002")
+    print(manager.get_profile())
