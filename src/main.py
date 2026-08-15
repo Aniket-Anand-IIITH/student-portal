@@ -31,3 +31,8 @@ dashboard_status = "pending"
 def get_portal_version():
     """Return the current student portal version."""
     return "1.0"
+
+def get_portal_status():
+    """Return the current portal status."""
+    return "operational"
+
