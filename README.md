@@ -103,3 +103,17 @@ The main directories and files serve the following purposes:
 - `.gitignore` - Prevents temporary, environment, and IDE files from being tracked.
 
 The project structure is intentionally kept simple so that new features can be added through separate Git branches.
+
+## Development Guidelines
+
+When contributing to the project:
+
+1. Create a separate feature branch for new functionality.
+2. Make small, focused commits with descriptive messages.
+3. Test Python changes before committing them.
+4. Review the changes with `git status` and `git diff`.
+5. Push the branch to GitHub before creating a merge request or pull request.
+6. Keep the `main` branch stable and ready for release.
+
+
+
