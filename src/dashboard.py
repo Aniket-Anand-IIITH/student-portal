@@ -9,3 +9,8 @@ class Dashboard:
             "status": "active",
             "message": "Student dashboard ready"
         }
+
+    def set_status(self, status):
+        """Update the dashboard status."""
+        self.active = status == "active"
+
