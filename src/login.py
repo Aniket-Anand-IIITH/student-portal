@@ -11,3 +11,8 @@ class LoginManager:
             return True
 
         return False
+
+
+    def logout(self):
+        """End the current authenticated session."""
+        self.authenticated = False
