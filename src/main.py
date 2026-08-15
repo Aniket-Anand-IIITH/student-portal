@@ -6,9 +6,13 @@ def get_student_name():
     """Collect and validate the student's name."""
     student_name = input("Enter your name: ").strip()
 
-    if not student_name:
-        print("Student name cannot be empty.")
-        return None
+   if not student_name:
+    print("Student name cannot be empty.")
+    return None
+
+   if len(student_name) < 2:
+    print("Student name must contain at least 2 characters.")
+    return None
 
     return student_name
 
